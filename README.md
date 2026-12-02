@@ -2,6 +2,8 @@
 
 Portfolio statique en français pour présenter les projets, les compétences techniques et une veille informatique sourcée. Le site ne nécessite ni framework, ni compilation, ni dépendance npm.
 
+La typographie Manrope est servie localement depuis `assets/fonts/` (licence SIL Open Font License incluse). Les vignettes de technologies dans la section compétences ouvrent leurs documentations officielles.
+
 ## Prévisualisation locale
 
 Ouvrir `index.html` dans un navigateur. Pour tester comme un site, lancer un serveur statique depuis ce dossier, par exemple :
