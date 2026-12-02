@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101b2c">
+    <meta name="description" content="Portfolio de Maxime, étudiant en deuxième année de BTS SIO : projets de développement web, applications et préparation à l'oral.">
+    <title>Maxime Maréchal — Portfolio BTS SIO</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <header class="site-header">
+      <a class="brand" href="#accueil" aria-label="Maxime Maréchal, accueil">
+        <span class="brand-mark">M.</span>
+        <span class="brand-name">MAXIME<br><span>PORTFOLIO BTS SIO</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">
+        <span class="sr-only">Ouvrir le menu</span>
+        <span></span><span></span>
+      </button>
+      <nav class="navigation" id="navigation" aria-label="Navigation principale">
+        <a href="#profil">À propos</a>
+        <a href="#projets">Projets</a>
+        <a href="#competences">Compétences</a>
+        <a href="#oral">Préparer l’oral</a>
+        <a class="nav-contact" href="https://github.com/MaximeMarechal22" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="contenu">
+      <section class="hero section-wrap" id="accueil" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Étudiant en BTS SIO · 2ᵉ année</p>
+          <h1 id="hero-title">Je conçois des outils<br>qui <span class="accent-text">simplifient</span><br>le quotidien.</h1>
+          <p class="hero-intro">Développement web, applications et automatisation : voici les projets sur lesquels j’apprends, expérimente et transforme des idées en solutions concrètes.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projets">Découvrir mes projets <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#oral">Mon support d’oral <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <span>Basé en France</span><span class="meta-separator" aria-hidden="true"></span><span>Curieux par nature, développeur par passion</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Illustration d'un espace de travail numérique" role="img">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="code-window">
+            <div class="window-top"><span></span><span></span><span></span><small>projet.js</small></div>
+            <div class="code-lines" aria-hidden="true">
+              <span><i>01</i><b class="code-purple">const</b> idee = <b class="code-yellow">"besoin"</b>;</span>
+              <span><i>02</i><b class="code-purple">const</b> solution = <b class="code-blue">concevoir</b>(idee);</span>
+              <span><i>03</i></span>
+              <span><i>04</i><b class="code-green">console</b>.log(solution);</span>
+              <span><i>05</i><b class="code-comment">// tester, apprendre, améliorer</b></span>
+            </div>
+            <div class="window-tag"><span class="tag-spark">✳</span> de l’idée au produit</div>
+          </div>
+          <div class="floating-note note-top"><span class="note-icon">✳</span><span><b>Curiosité</b><small>mon moteur</small></span></div>
+          <div class="floating-note note-bottom"><span class="note-check">✓</span><span><b>Du concret</b><small>à chaque projet</small></span></div>
+          <div class="art-cross cross-one">＋</div>
+          <div class="art-cross cross-two">✳</div>
+        </div>
+        <a class="scroll-cue" href="#profil"><span></span> Faire défiler</a>
+      </section>
+
+      <section class="intro-section section-wrap" id="profil" aria-labelledby="profil-title">
+        <div class="section-kicker"><span>01</span> À PROPOS</div>
+        <div class="intro-grid">
+          <div>
+            <h2 id="profil-title">Apprendre en<br><span class="serif-accent">construisant.</span></h2>
+          </div>
+          <div class="intro-text">
+            <p class="lead">Je suis Maxime, étudiant en deuxième année de BTS Services Informatiques aux Organisations.</p>
+            <p>J’aime développer des applications complètes, du besoin de départ jusqu’à l’interface et aux données. Mes projets m’ont amené à travailler sur des sites web, des API, des logiciels Windows et des outils d’automatisation.</p>
+            <p>Ce portfolio rassemble mes réalisations scolaires et personnelles. Pour les projets d’équipe, je présente le projet et les éléments techniques visibles dans le dépôt ; à l’oral, je précise le périmètre que j’ai personnellement pris en charge.</p>
+            <a class="inline-link" href="https://github.com/MaximeMarechal22" target="_blank" rel="noreferrer">Explorer mon GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="values-row">
+          <div class="value-item"><span class="value-number">01</span><span><b>Comprendre</b><small>le besoin avant la solution</small></span></div>
+          <div class="value-item"><span class="value-number">02</span><span><b>Construire</b><small>avec méthode et curiosité</small></span></div>
+          <div class="value-item"><span class="value-number">03</span><span><b>Améliorer</b><small>grâce aux tests et retours</small></span></div>
+        </div>
+      </section>
+
+      <section class="projects-section" id="projets" aria-labelledby="projects-title">
+        <div class="section-wrap">
+          <div class="section-kicker"><span>02</span> SÉLECTION DE PROJETS</div>
+          <div class="section-heading">
+            <div>
+              <h2 id="projects-title">Des projets,<br><span class="serif-accent">des choses apprises.</span></h2>
+              <p>Projets de BTS, créations personnelles et réalisation professionnelle.</p>
+            </div>
+            <div class="project-count"><strong>09</strong><span>projets<br>présentés</span></div>
+          </div>
+
+          <div class="project-filters" role="group" aria-label="Filtrer les projets">
+            <button type="button" class="filter-button is-active" data-filter="all" aria-pressed="true">Tous <span>09</span></button>
+            <button type="button" class="filter-button" data-filter="scolaire" aria-pressed="false">BTS <span>04</span></button>
+            <button type="button" class="filter-button" data-filter="personnel" aria-pressed="false">Personnel <span>04</span></button>
+            <button type="button" class="filter-button" data-filter="professionnel" aria-pressed="false">Professionnel <span>01</span></button>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card project-featured" data-category="scolaire">
+              <div class="project-visual visual-finder">
+                <span class="visual-label">PROJET BTS</span>
+                <div class="finder-preview">
+                  <div class="preview-search"><span>⌕</span> Trouver un séjour <b>↗</b></div>
+                  <div class="preview-stays"><span>AMOR</span><span>BYZANCE</span><span>CARAÏBES</span></div>
+                  <div class="preview-lines"><i></i><i></i><i></i></div>
+                </div>
+                <span class="visual-index">01 / 09</span>
+              </div>
+              <div class="project-content">
+                <div class="project-topline"><span>APPLICATION WEB</span><span class="project-status"><i></i> Projet académique</span></div>
+                <h3>Finder <span class="project-arrow" aria-hidden="true">↗</span></h3>
+                <p>Application de réservation de chambres pour un groupement hôtelier. Le front React échange avec une API Express pour rechercher et filtrer les chambres selon l’hôtel, les dates, la capacité, le prix et la catégorie.</p>
+                <div class="project-skills"><span>React</span><span>Express</span><span>API REST</span><span>JavaScript</span></div>
+                <p class="project-footnote">Projet académique · dépôt GitHub privé</p>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="scolaire">
+              <div class="project-visual visual-atlantik">
+                <span class="visual-label">PROJET BTS</span>
+                <div class="ship-art" aria-hidden="true"><span>✳</span><div class="ship-hull"></div><div class="ship-sail"></div><div class="ship-waves"></div></div>
+                <span class="visual-index">02 / 09</span>
+              </div>
+              <div class="project-content">
+                <div class="project-topline"><span>SOLUTION DE RÉSERVATION</span><span class="project-status"><i></i> Projet académique</span></div>
+                <h3>Atlantik <span class="project-arrow" aria-hidden="true">↗</span></h3>
+                <p>Deux applications complémentaires pour une compagnie maritime fictive : un site de réservation et un outil d’administration pour gérer les traversées, les tarifs, les bateaux et les réservations.</p>
+                <div class="project-skills"><span>PHP</span><span>CodeIgniter</span><span>C#</span><span>MySQL</span></div>
+                <p class="project-footnote">Projet académique · dépôts GitHub privés</p>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="scolaire">
+              <div class="project-visual visual-biblio">
+                <span class="visual-label">PROJET BTS</span>
+                <div class="book-stack" aria-hidden="true"><span></span><span></span><span></span><b>lecture<br>& données</b></div>
+                <span class="visual-index">03 / 09</span>
+              </div>
+              <div class="project-content">
+                <div class="project-topline"><span>APPLICATION WEB</span><span class="project-status"><i></i> Projet académique</span></div>
+                <h3>BiblioDrive <span class="project-arrow" aria-hidden="true">↗</span></h3>
+                <p>Site de bibliothèque permettant de consulter les nouveautés et les fiches de livres, rechercher dans le catalogue, créer un compte et réserver des ouvrages.</p>
+                <div class="project-skills"><span>PHP</span><span>SQL</span><span>HTML</span><span>Bootstrap</span></div>
+                <p class="project-footnote">Projet académique · dépôt GitHub privé</p>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="scolaire">
+              <div class="project-visual visual-logwatch">
+                <span class="visual-label">PROJET BTS</span>
+                <div class="terminal-art" aria-hidden="true"><b>&gt; logwatch --analyze</b><span>[ OK ] lecture des journaux</span><span>[ !! ] anomalies détectées</span><span>[ → ] rapport.json</span><i>_</i></div>
+                <span class="visual-index">04 / 09</span>
+              </div>
+              <div class="project-content">
+                <div class="project-topline"><span>OUTIL DE SUPERVISION</span><span class="project-status"><i></i> Sujet en cours</span></div>
+                <h3>LogWatch <span class="project-arrow" aria-hidden="true">↗</span></h3>
+                <p>Projet Python autour de l’analyse de journaux Apache : lecture et validation des lignes, détection de comportements anormaux et génération de rapports JSON. Le dépôt part d’un kit pédagogique ; les fonctionnalités finalisées sont à distinguer du travail restant.</p>
+                <div class="project-skills"><span>Python</span><span>Logs Apache</span><span>JSON</span><span>pytest</span></div>
+                <p class="project-footnote">Projet académique · dépôt GitHub privé</p>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="personnel">
+              <div class="project-visual visual-filescreen">
+                <span class="visual-label">APPLICATION WINDOWS</span>
+                <div class="screen-art" aria-hidden="true"><div class="screen-frame"><span>▶</span><i>LIVE OVERLAY</i></div><div class="screen-chat"><b>discord</b><span>!chute #grand</span><span>nouveau média reçu</span></div></div>
+                <span class="visual-index">05 / 09</span>
+              </div>
+              <div class="project-content">
+                <div class="project-topline"><span>LOGICIEL & AUTOMATISATION</span><span class="project-status"><i></i> Projet personnel</span></div>
+                <h3>FileScreen <span class="project-arrow" aria-hidden="true">↗</span></h3>
+                <p>Application Windows qui affiche des images, vidéos ou textes en overlay à partir de commandes reçues sur Discord. J’y ai développé les animations, les effets visuels, le ciblage par pseudo et la mise à jour automatique.</p>
+                <div class="project-skills"><span>Python</span><span>CustomTkinter</span><span>Discord.py</span><span>OpenCV</span></div>
+                <a class="project-link" href="https://github.com/MaximeMarechal22/FileScreen" target="_blank" rel="noreferrer">Voir le dépôt <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="personnel">
+              <div class="project-visual visual-wellcase">
+                <span class="visual-label">APPLICATION FULL-STACK</span>
+                <div class="case-art" aria-hidden="true"><div class="case-glow"></div><div class="case-box"><span>✳</span><b>W</b></div><div class="case-caption">VIRTUAL CASES</div></div>
+                <span class="visual-index">06 / 09</span>
+              </div>
+              <div class="project-content">
+                <div class="project-topline"><span>WEB & API</span><span class="project-status"><i></i> Projet personnel</span></div>
+                <h3>WellCase <span class="project-arrow" aria-hidden="true">↗</span></h3>
+                <p>Plateforme de caisses virtuelles, sans argent réel : ouverture de caisses, inventaire, améliorations, missions, récompenses quotidiennes et espace d’administration.</p>
+                <div class="project-skills"><span>FastAPI</span><span>React</span><span>SQLAlchemy</span><span>SQLite</span></div>
+                <a class="project-link" href="https://wellcase.onrender.com" target="_blank" rel="noreferrer">Visiter le projet <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="personnel">
+              <div class="project-visual visual-nono">
+                <span class="visual-label">PWA · LECTURE</span>
+                <div class="garden-art" aria-hidden="true"><div class="garden-sun"></div><div class="garden-book">📖</div><div class="garden-plant plant-one">✳</div><div class="garden-plant plant-two">✳</div><div class="garden-ground"></div></div>
+                <span class="visual-index">07 / 09</span>
+              </div>
+              <div class="project-content">
+                <div class="project-topline"><span>APPLICATION PERSONNELLE</span><span class="project-status"><i></i> Projet personnel</span></div>
+                <h3>Nono’s Book <span class="project-arrow" aria-hidden="true">↗</span></h3>
+                <p>Expérience de lecture personnelle qui associe suivi de lecture, jardin 3D animé, météo et intégration musicale, avec une approche PWA pensée pour iPhone.</p>
+                <div class="project-skills"><span>Three.js</span><span>Supabase</span><span>PWA</span><span>API</span></div>
+                <a class="project-link" href="https://nono-s-books.vercel.app" target="_blank" rel="noreferrer">Voir la démo <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="personnel">
+              <div class="project-visual visual-viral">
+                <span class="visual-label">AUTOMATISATION & IA</span>
+                <div class="video-art" aria-hidden="true"><div class="video-play">▶</div><div class="video-caption">IDÉE → VIDÉO</div><div class="video-track"><i></i><i></i><i></i><i></i><i></i></div></div>
+                <span class="visual-index">08 / 09</span>
+              </div>
+              <div class="project-content">
+                <div class="project-topline"><span>PIPELINE DE PRODUCTION</span><span class="project-status"><i></i> Projet personnel</span></div>
+                <h3>Viral Factory <span class="project-arrow" aria-hidden="true">↗</span></h3>
+                <p>Projet Python qui automatise les étapes de production de vidéos courtes : sélection d’un sujet, génération de script, voix, sous-titres, assemblage FFmpeg et suivi des performances.</p>
+                <div class="project-skills"><span>Python</span><span>FFmpeg</span><span>APIs</span><span>SQLite</span></div>
+                <p class="project-footnote">Projet personnel · dépôt GitHub privé</p>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="professionnel">
+              <div class="project-visual visual-jardins">
+                <span class="visual-label">SITE PROFESSIONNEL</span>
+                <div class="garden-site" aria-hidden="true"><span>JARDINS<br><b>DE PAN</b></span><i>cultiver le vivant</i><div class="garden-site-sun"></div><div class="garden-site-hill"></div></div>
+                <span class="visual-index">09 / 09</span>
+              </div>
+              <div class="project-content">
+                <div class="project-topline"><span>WEB & INTÉGRATION</span><span class="project-status"><i></i> Réalisation professionnelle</span></div>
+                <h3>Jardins de Pan <span class="project-arrow" aria-hidden="true">↗</span></h3>
+                <p>Site internet d’une entreprise de paysagisme, avec intégration de contenus et un module météo présentant des informations et conseils adaptés.</p>
+                <div class="project-skills"><span>WordPress</span><span>PHP</span><span>Python</span><span>HTML / CSS</span></div>
+                <a class="project-link" href="https://jardinsdepan.fr" target="_blank" rel="noreferrer">Visiter le site <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+          </div>
+
+          <p class="projects-note"><span aria-hidden="true">↗</span> Certains dépôts sont privés : leur présentation peut s’appuyer sur une démonstration ou des captures préparées pour l’oral.</p>
+        </div>
+      </section>
+
+      <section class="skills-section section-wrap" id="competences" aria-labelledby="skills-title">
+        <div class="section-kicker"><span>03</span> COMPÉTENCES & OUTILS</div>
+        <div class="skills-grid">
+          <div>
+            <h2 id="skills-title">Une boîte à outils<br><span class="serif-accent">qui s’agrandit.</span></h2>
+            <p class="skills-intro">Des technologies mobilisées au fil des projets, des cours et des expérimentations. Je continue à les approfondir en les mettant en pratique.</p>
+          </div>
+          <div class="skill-groups">
+            <div class="skill-group"><span class="skill-label">LANGAGES</span><div class="skill-tags"><span>JavaScript</span><span>Python</span><span>PHP</span><span>C#</span><span>SQL</span><span>Kotlin</span><span>HTML / CSS</span></div></div>
+            <div class="skill-group"><span class="skill-label">FRAMEWORKS & PLATEFORMES</span><div class="skill-tags"><span>React</span><span>FastAPI</span><span>CodeIgniter</span><span>Bootstrap</span><span>WordPress</span><span>Three.js</span></div></div>
+            <div class="skill-group"><span class="skill-label">PRATIQUES & OUTILS</span><div class="skill-tags"><span>API REST</span><span>Git / GitHub</span><span>Bases de données</span><span>Tests</span><span>Déploiement web</span><span>Conception d’interface</span></div></div>
+          </div>
+        </div>
+        <div class="skills-bottom"><span class="skills-star">✳</span><p><b>Ma méthode :</b> comprendre le besoin, découper le problème, développer une première version, tester et itérer.</p></div>
+      </section>
+
+      <section class="oral-section" id="oral" aria-labelledby="oral-title">
+        <div class="section-wrap oral-wrap">
+          <div class="section-kicker section-kicker-light"><span>04</span> SUPPORT DE PRÉPARATION</div>
+          <div class="oral-header">
+            <div>
+              <p class="eyebrow eyebrow-light">BTS SIO · PRÉSENTATION DE PROJET</p>
+              <h2 id="oral-title">À l’oral, je raconte<br><span class="serif-accent">la démarche.</span></h2>
+            </div>
+            <p class="oral-lead">Un projet se défend mieux quand on sait expliquer le problème, ses choix et sa contribution personnelle — pas seulement montrer du code.</p>
+          </div>
+          <div class="oral-steps">
+            <article><span>01</span><h3>Le contexte</h3><p>Quel besoin, quels utilisateurs et quelles contraintes ?</p></article>
+            <article><span>02</span><h3>Ma contribution</h3><p>Quelles tâches ai-je prises en charge, individuellement ou en équipe ?</p></article>
+            <article><span>03</span><h3>Les choix</h3><p>Comment l’application est-elle organisée ? Pourquoi ces technologies ?</p></article>
+            <article><span>04</span><h3>La démonstration</h3><p>Quel parcours concret illustre le mieux la solution ?</p></article>
+            <article><span>05</span><h3>Le recul</h3><p>Qu’ai-je appris, testé, sécurisé ou envie d’améliorer ?</p></article>
+          </div>
+          <div class="oral-bottom">
+            <div class="oral-reminder"><span class="reminder-icon">!</span><p><b>À adapter aux consignes de l’examen.</b><br>Ce portfolio est un support de présentation : il ne remplace pas les documents, productions ni modalités demandés par l’établissement ou le jury.</p></div>
+            <a class="button button-light" href="https://www.education.gouv.fr/bo/2023/Hebdo14/ESRS2302192A" target="_blank" rel="noreferrer">Consulter le Bulletin officiel <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section section-wrap" aria-labelledby="contact-title">
+        <div class="section-kicker"><span>05</span> ET MAINTENANT ?</div>
+        <div class="contact-content">
+          <div><h2 id="contact-title">On parle<br><span class="serif-accent">technique ?</span></h2><p>Un projet, une question ou simplement envie d’échanger ? Retrouve-moi sur GitHub.</p></div>
+          <a class="button button-primary contact-button" href="https://github.com/MaximeMarechal22" target="_blank" rel="noreferrer">Me retrouver sur GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-wrap footer-inner">
+        <a class="brand footer-brand" href="#accueil"><span class="brand-mark">M.</span><span class="brand-name">MAXIME<br><span>PORTFOLIO BTS SIO</span></span></a>
+        <p>Conçu avec curiosité, construit avec soin.</p>
+        <a href="#accueil" class="back-top">Retour en haut ↑</a>
+      </div>
+      <div class="section-wrap footer-bottom"><span>© <span id="current-year">2026</span> Maxime Maréchal</span><span>Portfolio étudiant · BTS SIO</span></div>
+    </footer>
+  </body>
+</html>
