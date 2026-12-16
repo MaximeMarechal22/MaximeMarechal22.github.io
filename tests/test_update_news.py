@@ -25,27 +25,27 @@ class UpdateNewsTests(unittest.TestCase):
         feed_xml = """<?xml version="1.0"?>
         <rss><channel>
           <item>
-            <title>Vulnérabilité dans un logiciel</title>
-            <link>https://www.cert.cyber.gouv.fr/avis/older/</link>
-            <description><![CDATA[<p>Un avis officiel de sécurité.</p>]]></description>
+            <title>Nouvelle avancée sur les modèles</title>
+            <link>https://openai.com/index/older/</link>
+            <description><![CDATA[<p>Une nouvelle fonctionnalité pour les développeurs.</p>]]></description>
             <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
           </item>
           <item>
-            <title>Agenda de la semaine</title>
-            <link>https://www.cert.cyber.gouv.fr/actualite/newer/</link>
-            <description>Rencontres et événements à venir.</description>
+            <title>Nouveauté produit</title>
+            <link>https://openai.com/index/newer/</link>
+            <description>Une nouvelle capacité de recherche.</description>
             <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
           </item>
           <item>
-            <title>Vulnérabilité publiée plus tard</title>
-            <link>https://www.cert.cyber.gouv.fr/avis/future/</link>
-            <description>Un avis officiel programmé dans le futur.</description>
+            <title>Annonce publiée plus tard</title>
+            <link>https://openai.com/index/future/</link>
+            <description>Une annonce officielle programmé dans le futur.</description>
             <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
           </item>
           <item>
-            <title>Vulnérabilité externe</title>
+            <title>Annonce externe</title>
             <link>https://example.com/unsafe/</link>
-            <description>Un lien qui ne vient pas du CERT-FR.</description>
+            <description>Un lien qui ne vient pas d'OpenAI.</description>
             <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
           </item>
         </channel></rss>""".encode("utf-8")
@@ -57,8 +57,33 @@ class UpdateNewsTests(unittest.TestCase):
                 now=datetime(2026, 12, 16, 8, 59, tzinfo=timezone.utc),
             )
 
-        self.assertEqual(article["title"], "Vulnérabilité dans un logiciel")
-        self.assertEqual(article["url"], "https://www.cert.cyber.gouv.fr/avis/older/")
+        self.assertEqual(article["title"], "Nouvelle avancée sur les modèles")
+        self.assertEqual(article["url"], "https://openai.com/index/older/")
+        self.assertNotIn("_date", article)
+
+    def test_anthropic_html_selects_latest_official_article(self):
+        news_html = """<html><body>
+        <li class="bxgyUW_row" data-listing-row="older"><div>
+          <a href="/news/older"><h3>Article Anthropic ancien</h3></a>
+          <p>Une avancée de recherche sur les modèles Claude.</p>
+          <time>Dec 14, 2026</time>
+        </div></li>
+        <li class="bxgyUW_row" data-listing-row="newer"><div>
+          <a href="/news/newer"><h3>Article Anthropic récent</h3></a>
+          <p>Une nouvelle capacité pour Claude.</p>
+          <time>Dec 15, 2026</time>
+        </div></li>
+        </body></html>""".encode("utf-8")
+        feed = update_news.FEEDS[1]
+
+        with patch.object(update_news, "urlopen", return_value=BytesIO(news_html)):
+            article = update_news.read_anthropic_news(
+                feed,
+                now=datetime(2026, 12, 16, 8, 59, tzinfo=timezone.utc),
+            )
+
+        self.assertEqual(article["title"], "Article Anthropic récent")
+        self.assertEqual(article["url"], "https://www.anthropic.com/news/newer")
         self.assertNotIn("_date", article)
 
 

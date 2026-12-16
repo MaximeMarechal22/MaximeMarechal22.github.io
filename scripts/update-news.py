@@ -15,24 +15,26 @@ OUTPUT = ROOT / "news.json"
 
 FEEDS = [
     {
-        "url": "https://www.cert.ssi.gouv.fr/feed/",
-        "source": "CERT-FR",
-        "category": "CYBERSÉCURITÉ",
-        "icon": "!",
-        "label": "CERT-FR · AVIS DE SÉCURITÉ",
-        "takeaway": "Consulter les avis officiels et appliquer les correctifs sans attendre.",
-        "hosts": {"cert.cyber.gouv.fr", "www.cert.cyber.gouv.fr"},
-        "keywords": ("vulnérabilité", "vulnerabilite", "avis", "alerte", "correctif"),
+        "url": "https://openai.com/news/rss.xml",
+        "source": "OpenAI",
+        "category": "INTELLIGENCE ARTIFICIELLE",
+        "icon": "O",
+        "label": "OPENAI · ACTUALITÉS",
+        "takeaway": "Analyser les nouveautés, les usages responsables et les limites des nouveaux modèles.",
+        "hosts": {"openai.com", "www.openai.com"},
+        "keywords": ("ai", "model", "models", "modèle", "modèles", "agent", "research", "safety"),
+        "type": "rss",
     },
     {
-        "url": "https://github.blog/changelog/feed/",
-        "source": "GitHub Changelog",
-        "category": "OUTILS DE DÉVELOPPEMENT",
-        "icon": "⌘",
-        "label": "GITHUB CHANGELOG · DÉVELOPPEMENT",
-        "takeaway": "Suivre l’évolution des outils et vérifier leur impact sur les projets.",
-        "hosts": {"github.blog", "blog.github.com"},
-        "keywords": ("security", "secret", "developer", "api", "code", "copilot", "action"),
+        "url": "https://www.anthropic.com/news",
+        "source": "Anthropic",
+        "category": "INTELLIGENCE ARTIFICIELLE",
+        "icon": "A",
+        "label": "ANTHROPIC · ACTUALITÉS",
+        "takeaway": "Suivre les avancées techniques, les évaluations de risques et les nouvelles capacités.",
+        "hosts": {"anthropic.com", "www.anthropic.com"},
+        "keywords": ("claude", "model", "ai", "research", "risk", "safety"),
+        "type": "anthropic-html",
     },
     {
         "url": "https://www.cnil.fr/fr/rss.xml",
@@ -43,6 +45,7 @@ FEEDS = [
         "takeaway": "Intégrer la protection des données dès la conception des services.",
         "hosts": {"www.cnil.fr", "cnil.fr"},
         "keywords": ("données personnelles", "donnees personnelles", "vie privée", "vie privee", "intelligence artificielle", "algorithme", "sécurité", "securite", "manipulation", "cookie", "risques en ligne"),
+        "type": "rss",
     },
 ]
 
@@ -74,6 +77,71 @@ def parse_date(value):
     if parsed.tzinfo is None:
         parsed = parsed.replace(tzinfo=timezone.utc)
     return parsed.astimezone(timezone.utc)
+
+
+def parse_anthropic_date(value):
+    months = {
+        "Jan": 1, "Feb": 2, "Mar": 3, "Apr": 4, "May": 5, "Jun": 6,
+        "Jul": 7, "Aug": 8, "Sep": 9, "Oct": 10, "Nov": 11, "Dec": 12,
+    }
+    match = re.fullmatch(r"([A-Z][a-z]{2})\s+(\d{1,2}),\s+(\d{4})", value.strip())
+    if not match:
+        raise ValueError(f"Format de date Anthropic inconnu : {value}")
+    month = months.get(match.group(1))
+    if month is None:
+        raise ValueError(f"Mois Anthropic inconnu : {value}")
+    return datetime(int(match.group(3)), month, int(match.group(2)), tzinfo=timezone.utc)
+
+
+def read_anthropic_news(feed, now=None):
+    request = Request(
+        feed["url"],
+        headers={"User-Agent": "MaximeMarechal22-portfolio-news/1.0", "Accept": "text/html"},
+    )
+    with urlopen(request, timeout=30) as response:
+        document = response.read().decode("utf-8")
+
+    current_time = now or datetime.now(timezone.utc)
+    entries = []
+    for block in re.findall(r'<li class="[^"]*bxgyUW_row[^"]*"[^>]*>(.*?)</li\s*>', document, re.I | re.S):
+        title_match = re.search(r"<h3[^>]*>(.*?)</h3>", block, re.I | re.S)
+        summary_match = re.search(r"<p[^>]*>(.*?)</p>", block, re.I | re.S)
+        link_match = re.search(r'href="(/news/[^"#?]+)"', block, re.I)
+        date_match = re.search(r"<time[^>]*>(.*?)</time>", block, re.I | re.S)
+        if not all((title_match, summary_match, link_match, date_match)):
+            continue
+
+        title = plain_text(title_match.group(1))
+        summary = plain_text(summary_match.group(1))
+        link = "https://www.anthropic.com" + link_match.group(1)
+        try:
+            published_at = parse_anthropic_date(plain_text(date_match.group(1)))
+        except ValueError:
+            continue
+        if published_at > current_time:
+            continue
+
+        entries.append({
+            "title": title,
+            "summary": summary,
+            "url": link,
+            "publishedAt": published_at.isoformat().replace("+00:00", "Z"),
+            "_date": published_at,
+        })
+
+    if not entries:
+        raise RuntimeError("Aucun article exploitable dans la page officielle Anthropic.")
+
+    latest = max(entries, key=lambda entry: entry["_date"])
+    latest.pop("_date")
+    latest.update({
+        "source": feed["source"],
+        "category": feed["category"],
+        "icon": feed["icon"],
+        "label": feed["label"],
+        "takeaway": feed["takeaway"],
+    })
+    return latest
 
 
 def read_feed(feed, now=None):
@@ -133,7 +201,10 @@ def read_feed(feed, now=None):
 
 
 def main():
-    articles = [read_feed(feed) for feed in FEEDS]
+    articles = [
+        read_anthropic_news(feed) if feed["type"] == "anthropic-html" else read_feed(feed)
+        for feed in FEEDS
+    ]
     articles.sort(key=lambda article: article["publishedAt"], reverse=True)
     payload = {
         "updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),

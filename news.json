@@ -1,22 +1,11 @@
 {
-  "updatedAt": "2026-12-16T09:00:36Z",
+  "updatedAt": "2026-12-16T15:25:53Z",
   "articles": [
     {
-      "title": "Secret scanning adds detectors for Datadog and Siemens",
-      "summary": "Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories.",
-      "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
-      "publishedAt": "2026-12-16T02:20:04Z",
-      "source": "GitHub Changelog",
-      "category": "OUTILS DE DÉVELOPPEMENT",
-      "icon": "⌘",
-      "label": "GITHUB CHANGELOG · DÉVELOPPEMENT",
-      "takeaway": "Suivre l’évolution des outils et vérifier leur impact sur les projets."
-    },
-    {
-      "title": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
-      "summary": "Sur Internet, nos traces, nos habitudes et même nos émotions peuvent être utilisées pour tenter de nous manipuler. Avant de croire, cliquer ou partager, prenons le temps de vérifier.",
-      "url": "https://www.cnil.fr/fr/conseils-risques-manipulation",
-      "publishedAt": "2026-12-14T12:00:00Z",
+      "title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
+      "summary": "Lancée par la CNIL il y a un an, l’application FantomApp s’impose comme un outil pédagogique innovant pour sensibiliser les jeunes aux enjeux de la protection des données sur les réseaux sociaux.",
+      "url": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
+      "publishedAt": "2026-12-16T12:00:00Z",
       "source": "CNIL",
       "category": "DONNÉES & VIE PRIVÉE",
       "icon": "◈",
@@ -24,15 +13,26 @@
       "takeaway": "Intégrer la protection des données dès la conception des services."
     },
     {
-      "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
-      "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités.",
-      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "source": "CERT-FR",
-      "category": "CYBERSÉCURITÉ",
-      "icon": "!",
-      "label": "CERT-FR · AVIS DE SÉCURITÉ",
-      "takeaway": "Consulter les avis officiels et appliquer les correctifs sans attendre."
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "source": "OpenAI",
+      "category": "INTELLIGENCE ARTIFICIELLE",
+      "icon": "O",
+      "label": "OPENAI · ACTUALITÉS",
+      "takeaway": "Analyser les nouveautés, les usages responsables et les limites des nouveaux modèles."
+    },
+    {
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "source": "Anthropic",
+      "category": "INTELLIGENCE ARTIFICIELLE",
+      "icon": "A",
+      "label": "ANTHROPIC · ACTUALITÉS",
+      "takeaway": "Suivre les avancées techniques, les évaluations de risques et les nouvelles capacités."
     }
   ]
 }

@@ -16,7 +16,7 @@ Puis ouvrir <http://localhost:8000>.
 
 ## Veille informatique
 
-Les articles sont récupérés depuis les flux RSS du CERT-FR, du GitHub Changelog et de la CNIL. Le workflow GitHub Actions `.github/workflows/update-news.yml` les actualise chaque jour à 05:15 UTC et publie le nouveau `news.json` sur `main`. Il peut aussi être lancé manuellement depuis l’onglet **Actions**. Le navigateur signale si la dernière édition a plus de 36 heures ou si le fichier est indisponible.
+Les articles sont récupérés depuis les sources officielles OpenAI, Anthropic et la CNIL. Le workflow GitHub Actions `.github/workflows/update-news.yml` les actualise chaque jour à 05:15 UTC et publie le nouveau `news.json` sur `main`. Il peut aussi être lancé manuellement depuis l’onglet **Actions**. Le navigateur signale si la dernière édition a plus de 36 heures ou si le fichier est indisponible.
 
 ## Publication sur GitHub Pages
 
