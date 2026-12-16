@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#101b2c">
+    <meta name="theme-color" content="#0c0d12">
     <meta name="description" content="Portfolio de Maxime Maréchal : applications web, logiciels, automatisation, compétences techniques et veille informatique.">
     <title>Maxime Maréchal — Portfolio BTS SIO</title>
     <link rel="stylesheet" href="styles.css">
@@ -315,7 +315,7 @@
         <div class="section-wrap">
           <div class="watch-topline">
             <div class="section-kicker section-kicker-light"><span>04</span> VEILLE INFORMATIQUE</div>
-            <span class="watch-updated"><i></i> ÉDITION · 02 DÉC. 2026</span>
+            <span class="watch-updated"><i></i> MISE À JOUR · <time id="watch-updated-date">EN COURS</time></span>
           </div>
           <div class="watch-heading">
             <div>
@@ -324,33 +324,11 @@
             </div>
             <p>Une veille utile ne se limite pas aux nouveautés : elle aide à comprendre les risques, faire de meilleurs choix techniques et développer des services plus responsables.</p>
           </div>
-          <div class="watch-grid">
-            <article class="watch-card watch-security">
-              <div class="watch-card-top"><span class="watch-topic"><span class="watch-topic-icon">!</span> CYBERSÉCURITÉ</span><time datetime="2026-12-01">01 DÉC. 2026</time></div>
-              <p class="watch-source">CERT-FR · AVIS DE SÉCURITÉ</p>
-              <h3>Samba : une vulnérabilité à corriger</h3>
-              <p>Le CERT-FR signale une vulnérabilité pouvant affecter l’intégrité des données dans Samba. Les versions antérieures à 4.25.2 sont concernées : vérifier la version déployée et appliquer le correctif éditeur.</p>
-              <div class="watch-takeaway"><b>À retenir</b><span>Inventorier ses dépendances et traiter les avis de sécurité rapidement.</span></div>
-              <a href="https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/" target="_blank" rel="noreferrer">Lire l’avis CERT-FR <span aria-hidden="true">↗</span></a>
-            </article>
-            <article class="watch-card watch-dev">
-              <div class="watch-card-top"><span class="watch-topic"><span class="watch-topic-icon">⌘</span> OUTILS DE DÉVELOPPEMENT</span><time datetime="2026-11-23">23 NOV. 2026</time></div>
-              <p class="watch-source">GITHUB CHANGELOG · DEVSECOPS</p>
-              <h3>Détection de secrets : moins de faux positifs</h3>
-              <p>GitHub ajuste la détection des webhooks Slack pour ignorer les URL qui ne suivent pas leur format réel. Un signal plus précis rend les alertes de sécurité plus exploitables au quotidien.</p>
-              <div class="watch-takeaway"><b>À retenir</b><span>La sécurité du code dépend aussi de la qualité des alertes et de leur traitement.</span></div>
-              <a href="https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack/" target="_blank" rel="noreferrer">Lire la mise à jour GitHub <span aria-hidden="true">↗</span></a>
-            </article>
-            <article class="watch-card watch-data">
-              <div class="watch-card-top"><span class="watch-topic"><span class="watch-topic-icon">◈</span> IA & DONNÉES PERSONNELLES</span><time datetime="2026-11-20">20 NOV. 2026</time></div>
-              <p class="watch-source">CNIL · IA & ÉDUCATION</p>
-              <h3>IA à l’école : penser à la vie privée</h3>
-              <p>Une résolution internationale présentée par la CNIL met en avant onze principes pour encadrer l’IA en éducation : finalité, minimisation, sécurité, transparence et protection des mineurs.</p>
-              <div class="watch-takeaway"><b>À retenir</b><span>Intégrer la protection des données dès la conception, pas après le lancement.</span></div>
-              <a href="https://www.cnil.fr/fr/gpa-ia-education" target="_blank" rel="noreferrer">Lire le décryptage CNIL <span aria-hidden="true">↗</span></a>
-            </article>
+          <div class="watch-grid" id="watch-grid" aria-live="polite" aria-busy="true">
+            <p class="watch-loading">Chargement des derniers articles…</p>
           </div>
-          <div class="watch-footer"><span>Sources primaires · résumés rédigés pour ce portfolio</span><a href="https://cert.cyber.gouv.fr/" target="_blank" rel="noreferrer">Suivre le CERT-FR <span aria-hidden="true">↗</span></a></div>
+          <p class="watch-error" id="watch-error" role="alert" hidden></p>
+          <div class="watch-footer"><span>Flux officiels · articles et résumés issus des sources</span><a href="https://cert.cyber.gouv.fr/" target="_blank" rel="noreferrer">Suivre le CERT-FR <span aria-hidden="true">↗</span></a></div>
         </div>
       </section>
 

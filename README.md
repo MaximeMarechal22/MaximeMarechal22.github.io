@@ -6,13 +6,17 @@ La typographie Manrope est servie localement depuis `assets/fonts/` (licence SIL
 
 ## Prévisualisation locale
 
-Ouvrir `index.html` dans un navigateur. Pour tester comme un site, lancer un serveur statique depuis ce dossier, par exemple :
+La veille charge `news.json` : lancer un serveur statique depuis ce dossier plutôt que d’ouvrir directement `index.html`, par exemple :
 
 ```powershell
 python -m http.server 8000
 ```
 
 Puis ouvrir <http://localhost:8000>.
+
+## Veille informatique
+
+Les articles sont récupérés depuis les flux RSS du CERT-FR, du GitHub Changelog et de la CNIL. Le workflow GitHub Actions `.github/workflows/update-news.yml` les actualise chaque jour à 05:15 UTC et publie le nouveau `news.json` sur `main`. Il peut aussi être lancé manuellement depuis l’onglet **Actions**. Le navigateur signale si la dernière édition a plus de 36 heures ou si le fichier est indisponible.
 
 ## Publication sur GitHub Pages
 
@@ -26,7 +30,7 @@ Le site sera publié à l'adresse <https://maximemarechal22.github.io/>.
 
 - Relire chaque fiche et préciser les tâches que tu as personnellement réalisées, notamment pour les travaux en équipe et les projets encore en cours.
 - Ajouter des projets ou adapter les catégories dans `index.html`.
-- Mettre à jour la date et les trois articles de veille dans la section « Veille informatique » ; les résumés sont éditoriaux et les liens pointent vers les sources d'origine.
+- Modifier les sources, catégories et conseils de veille dans `scripts/update-news.py` ; les titres, résumés et dates sont récupérés automatiquement depuis les flux officiels.
 - Ajouter un moyen de contact public si tu souhaites en afficher un.
 
 Les fiches reprennent les informations disponibles sur le profil GitHub et les dépôts du compte. Aucun jeton, mot de passe ou fichier de configuration n'est nécessaire au site.
