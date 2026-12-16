@@ -44,10 +44,10 @@ const watchGrid = document.querySelector("#watch-grid");
 const watchError = document.querySelector("#watch-error");
 const watchUpdatedDate = document.querySelector("#watch-updated-date");
 const allowedWatchHosts = new Set([
-  "cert.cyber.gouv.fr",
-  "www.cert.cyber.gouv.fr",
-  "blog.github.com",
-  "github.blog",
+  "openai.com",
+  "www.openai.com",
+  "anthropic.com",
+  "www.anthropic.com",
   "www.cnil.fr",
   "cnil.fr",
 ]);
