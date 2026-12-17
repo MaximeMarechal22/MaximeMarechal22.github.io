@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-16T15:25:53Z",
+  "updatedAt": "2026-12-17T11:40:48Z",
   "articles": [
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "source": "OpenAI",
+      "category": "INTELLIGENCE ARTIFICIELLE",
+      "icon": "O",
+      "label": "OPENAI · ACTUALITÉS",
+      "takeaway": "Analyser les nouveautés, les usages responsables et les limites des nouveaux modèles."
+    },
     {
       "title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
       "summary": "Lancée par la CNIL il y a un an, l’application FantomApp s’impose comme un outil pédagogique innovant pour sensibiliser les jeunes aux enjeux de la protection des données sur les réseaux sociaux.",
@@ -13,21 +24,10 @@
       "takeaway": "Intégrer la protection des données dès la conception des services."
     },
     {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
       "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "OpenAI",
-      "category": "INTELLIGENCE ARTIFICIELLE",
-      "icon": "O",
-      "label": "OPENAI · ACTUALITÉS",
-      "takeaway": "Analyser les nouveautés, les usages responsables et les limites des nouveaux modèles."
-    },
-    {
-      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-      "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "publishedAt": "2026-12-15T00:00:00Z",
       "source": "Anthropic",
       "category": "INTELLIGENCE ARTIFICIELLE",
       "icon": "A",
