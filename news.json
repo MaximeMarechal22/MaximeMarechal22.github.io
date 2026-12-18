@@ -1,16 +1,27 @@
 {
-  "updatedAt": "2026-12-17T11:40:48Z",
+  "updatedAt": "2026-12-18T11:18:53Z",
   "articles": [
     {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "publishedAt": "2026-12-17T00:00:00Z",
+      "title": "Global post-election report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "url": "https://openai.com/index/global-post-election-report",
+      "publishedAt": "2026-12-17T17:00:00Z",
       "source": "OpenAI",
       "category": "INTELLIGENCE ARTIFICIELLE",
       "icon": "O",
       "label": "OPENAI · ACTUALITÉS",
       "takeaway": "Analyser les nouveautés, les usages responsables et les limites des nouveaux modèles."
+    },
+    {
+      "title": "Introducing Claude Conjectures",
+      "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology.",
+      "url": "https://www.anthropic.com/news/announcements",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "source": "Anthropic",
+      "category": "INTELLIGENCE ARTIFICIELLE",
+      "icon": "A",
+      "label": "ANTHROPIC · ACTUALITÉS",
+      "takeaway": "Suivre les avancées techniques, les évaluations de risques et les nouvelles capacités."
     },
     {
       "title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
@@ -22,17 +33,6 @@
       "icon": "◈",
       "label": "CNIL · DONNÉES PERSONNELLES",
       "takeaway": "Intégrer la protection des données dès la conception des services."
-    },
-    {
-      "title": "Advancing the Model Hardware Standard with Arm",
-      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Anthropic",
-      "category": "INTELLIGENCE ARTIFICIELLE",
-      "icon": "A",
-      "label": "ANTHROPIC · ACTUALITÉS",
-      "takeaway": "Suivre les avancées techniques, les évaluations de risques et les nouvelles capacités."
     }
   ]
 }
