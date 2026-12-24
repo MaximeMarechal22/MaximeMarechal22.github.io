@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T12:18:38Z",
+  "updatedAt": "2026-12-24T12:27:22Z",
   "articles": [
     {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "publishedAt": "2026-12-22T12:00:00Z",
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "url": "https://openai.com/index/animating-worlds",
+      "publishedAt": "2026-12-23T00:00:00Z",
       "source": "OpenAI",
       "category": "INTELLIGENCE ARTIFICIELLE",
       "icon": "O",
